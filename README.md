@@ -1,5 +1,5 @@
 ## hi there $\color{#800000}{\text{(┛◉Д◉)┛彡┻━┻}}$
-my bestiy fighting leatherback
+my bestiy fighting Otachi
 <img src="Art-otachi0020b.png" />
 
 <!--
