@@ -1,5 +1,5 @@
-## hi there $\color{#800000}{\text{(┛◉Д◉)┛彡┻━┻}}$
-my bestiy fighting Otachi
+## hi there my name is Striker Eureka $\color{#800000}{\text{(┛◉Д◉)┛彡┻━┻}}$
+My bestiy fighting Otachi. While I'm stuck because of an EMP.
 <img src="Art-otachi0020b.png" />
 
 <!--
